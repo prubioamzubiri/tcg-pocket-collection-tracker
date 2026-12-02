@@ -1,19 +1,32 @@
 {
-  "publicCollectionTitle": "Du siehst die aktuelle Sammlung von \"{{username}}\".",
-  "publicCollectionDescription": "Du siehst aktuell eine öffentliche Sammlung. Klicke auf einen der Navigationspunkte, um zu deiner eigenen Sammlung zurückzukehren.",
   "showPossibleTrades": "Mögliche Tauschobjekte anzeigen",
   "missionDetail": {
     "eligibleCards-singular": "Liste der berechtigten Karten: {{options}} option",
     "eligibleCards-plural": "Liste der berechtigten Karten: {{options}} optionen",
-    "chanceFrom": "Wahrscheinlichkeit aus {{pack}}: {{chance}}%"
+    "chanceFrom": "Wahrscheinlichkeit aus {{pack}}: {{chance}}%",
+    "manuallyMarkedComplete": "Manuell als abgeschlossen markiert",
+    "manuallyMarkComplete": "Manuell als abgeschlossen markieren"
   },
   "filters": {
     "allFilters": "Alle Filter",
-    "filtersCount": "Filters ({{count}})",
+    "filtersCount": "Filter",
     "clear": "Zurücksetzen",
     "share": "Teilen"
   },
   "stats": {
-    "summary": "{{selected}} ausgewählt, {{uniquesOwned}} einzigartige im Besitz, {{totalOwned}} Gesamt"
-  }
+    "shown": "Shown",
+    "owned": "Owned",
+    "copies": "Copies"
+  },
+  "trade": {
+    "button": "Tauschnachricht kopieren",
+    "publicTradePage": "Öffentliche Tauschseite",
+    "friendID": "Freundescode",
+    "lookingForCards": "Suche",
+    "forTradeCards": "Tausche",
+    "copiedInClipboard": "Zu tauschende Karten wurden in die Zwischenablage kopiert!"
+  },
+  "collectionOf": "Sammlung von",
+  "goToCollection": "Zur Sammlung",
+  "goToMissions": "Zu den Missionen"
 }

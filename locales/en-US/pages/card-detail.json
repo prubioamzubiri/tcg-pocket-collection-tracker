@@ -14,9 +14,12 @@
     "ability": "Ability",
     "abilityEffect": "Ability Effect",
     "details": "Details",
-    "updated": "Updated",
+    "updated": "Updated at {{time}}",
+    "neverUpdated": "Never registered",
     "alternateVersions": "Alternate versions",
-    "totalAmount": "Total amount"
+    "totalAmount": "Total amount",
+    "uncollect": "Uncollect",
+    "uncollectTooltip": "Uncollecting a card doesn't decrease the card count, but it will show the card as not collected."
   },
   "cardType": {
     "pokémon": "Pokémon",

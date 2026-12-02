@@ -1,6 +1,5 @@
 {
   "expansion": "Expansión",
-
   "geneticapex": "Genes Formidables",
   "mythicalisland": "La Isla Singular",
   "space-timesmackdown": "Pugna Espaciotemporal",
@@ -12,18 +11,26 @@
   "wisdomofseaandsky": "Saber Marino y Celeste",
   "secludedsprings": "Manantial Oculto",
   "promo-a": "Promo-A",
-
-  "geneticapex(a1)": "Genes Formidables (A1)",
-  "mythicalisland(a1a)": "La Isla Singular (A1a)",
-  "space-timesmackdown(a2)": "Pugna Espaciotemporal (A2)",
-  "triumphantlight(a2a)": "Luz Triunfal (A2a)",
-  "shiningrevelry(a2b)": "Festival Brillante (A2b)",
-  "celestialguardians(a3)": "Guardianes Celestiales (A3)",
-  "extradimensionalcrisis(a3a)": "Crisis Dimensional (A3a)",
-  "eeveegrove(a3b)": "Arboleda de Eevee (A3b)",
-  "wisdomofseaandsky(a4)": "Saber Marino y Celeste (A4)",
-  "secludedsprings(a4a)": "Manantial Oculto (A4a)",
-  "promo-a(p-a)": "Promo-A (P-A)",
-
-  "all": "Todas"
+  "all": "Todas",
+  "deluxepackex": "Sobre Deluxe ex",
+  "megarising": "Megaascenso",
+  "promo-b": "Promo-B",
+  "promo-c": "Promo-C",
+  "crimsonblaze": "Fuego Carmesí",
+  "fantasticalparade": "Desfile de Ensueño",
+  "paldeanwonders": "Encantos de Paldea",
+  "megashine": "Megavariocolor",
+  "pulsingaura": "Aura Pulsante",
+  "paradoxdrive": "Impulso Paradójico",
+  "everydaywonders": "Maravillas Cotidianas",
+  "ruleroftheskies": "Dominador de los Cielos",
+  "teamrocketsambition": "Ambición del Equipo Rocket",
+  "deluxepackmega": "Sobre Deluxe Mega",
+  "dualfusion": "Fusión Dual",
+  "firstpartners": "Primeros Compañeros",
+  "series-A": "Serie A",
+  "series-B": "Serie B",
+  "series-C": "Serie C",
+  "series-special": "Especial",
+  "series-promo": "Promo"
 }

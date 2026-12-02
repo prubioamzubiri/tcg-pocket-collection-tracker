@@ -1,19 +1,83 @@
 {
   "rarity": "Rarity",
-  "f-owned": {
+  "carddex": "Card Dex",
+  "trading": "Trading",
+  "f-selectAll": "Select all",
+  "f-clearAll": "Clear",
+  "f-ownership": {
     "all": "All",
     "missing": "Missing",
-    "owned": "Owned"
+    "registered": "Registered"
+  },
+  "f-trading": {
+    "all": "All",
+    "wanted": "Wanted",
+    "extra": "For trade"
   },
   "f-sortBy": {
     "sortBy": "Sort By",
-    "default": "Card ID",
-    "recent": "Recently updated",
-    "expansion-newest": "Expansion newest first"
+    "expansion-newest": "Expansion newest first",
+    "rarity": "Rarity",
+    "type": "Type",
+    "recent": "Recently updated"
   },
   "f-number": {
+    "label": "Copies owned",
     "numberCards": "Number of cards wanted",
     "maxNum": "Maximum number of cards",
     "minNum": "Minimum number of cards"
+  },
+  "f-owned": {
+    "all": "All",
+    "owned": "Owned",
+    "missing": "Missing"
+  },
+  "f-missiontype": {
+    "all": "All",
+    "normal": "Normal",
+    "secret": "Secret",
+    "complete": "Complete"
+  },
+  "f-type": {
+    "type": "Type",
+    "pokemon": "Pokémon",
+    "trainer": "Trainer"
+  },
+  "f-stage": {
+    "label": "Stage",
+    "basic": "Basic",
+    "stage1": "Stage 1",
+    "stage2": "Stage 2"
+  },
+  "f-pokemonKind": {
+    "label": "Kind",
+    "regular": "Regular",
+    "ex": "ex",
+    "megaex": "Mega ex"
+  },
+  "f-trainerSubtype": {
+    "item": "Item",
+    "supporter": "Supporter",
+    "tool": "Tool",
+    "stadium": "Stadium"
+  },
+  "f-ability": {
+    "label": "Ability",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "f-hp": {
+    "label": "HP",
+    "minHp": "Min HP",
+    "maxHp": "Max HP"
+  },
+  "f-retreat": {
+    "label": "Retreat",
+    "minRetreat": "Min retreat",
+    "maxRetreat": "Max retreat"
+  },
+  "f-advanced": {
+    "label": "More filters"
   }
 }
